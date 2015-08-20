@@ -74,5 +74,6 @@ For user convenience we have also placed it in directory "PBL_MET_old" on GitHub
 
 Since then the library has been expanded, revised and tested to the extent possible. In 2015, a task has been undercome by Servizi Territorio srl to place the current version of PBL_MET, now named _pbl_met_, in the open-source universe, as a mean of sharing knowledge and, yes, as a capability demonstrator ([Servizi Territorio srl](http://www.serviziterritorio.it) wins part of her bread by running atmospheric dispersion models, an activity demanding massive meteorological data quality assurance and processing).
 
-# Sections
+## What you may find in this Wiki
 
+In this Wiki you will find a short description of the modules (one chapter per module), and other information we imagined being useful, including some background for who is beginning.
