@@ -68,6 +68,8 @@ The actual _pb_met_ has originally been developed by [Servizi Territorio srl](ht
 
 For a time, PBL_MET has been also sold as a software product by Servizi Territorio srl.
 
+For user convenience we have also placed it in directory "PBL_MET_old" on GitHub source repository: that was our starting point, and to some extent it may still be useful. But please, consider its interest today is mainly historical. With time, more and more of it will be replaced by sounder routines, placed in "base" repository directory.
+
 ## And now...
 
 Since then the library has been expanded, revised and tested to the extent possible. In 2015, a task has been undercome by Servizi Territorio srl to place the current version of PBL_MET, now named _pbl_met_, in the open-source universe, as a mean of sharing knowledge and, yes, as a capability demonstrator ([Servizi Territorio srl](http://www.serviziterritorio.it) wins part of her bread by running atmospheric dispersion models, an activity demanding massive meteorological data quality assurance and processing).
