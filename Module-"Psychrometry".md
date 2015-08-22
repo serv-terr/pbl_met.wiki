@@ -17,9 +17,66 @@ Individual functions are described in following sections.
 
 ## Function WaterSaturationPressure
 
+Estimates the water vapor saturation pressure in air from current temperature.
+
+Call convention:
+
+    Es = WaterSaturationPressure(Ta)
+
+Input parameters:
+
+* Ta: Air temperature (K)
+
+Result:
+
+* Es: Saturation vapor pressure (hPa)
+
+Notes:
+
+1. Value given by this routine is an "absolute" pressure, and then should be used only close to sea level. At altitudes much above sea level this value should be reduced accordingly to pressure lapse with altitude.
+
+
 ## Function WaterVaporPressure
 
+Estimates actual water vapor partial pressure given wet and dry bulb temperature and pressure.
+
+Call convention:
+
+    Ew = WaterVaporPressure(Tw, Td, Pa)
+
+Input parameters:
+
+* Tw: Wet bulb temperature (K)
+* Td: Dry bulb temperature (K)
+* Pa: Air pressure (hPa)
+
+Result:
+
+* Ew: Water vapor partial pressure (hPa)
+
+Notes:
+
+1. Value given by this routine is an "absolute" pressure, and then should be used only close to sea level. At altitudes much above sea level this value should be reduced accordingly to pressure lapse with altitude.
+
+
 ## Function RelativeHumidity
+
+Estimate relative humidity given wet and dry bulb temperature and pressure.
+
+Call convention:
+
+    RelH = RelativeHumidity(Tw, Td, Pa)
+
+Input parameters:
+
+* Tw: Wet bulb temperature (K)
+* Td: Dry bulb temperature (K)
+* Pa: Air pressure (hPa)
+
+Result:
+
+* RelH: Relative humidity (%)
+
 
 ## Function DewPointTemperature
 
