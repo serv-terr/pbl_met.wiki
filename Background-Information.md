@@ -69,12 +69,85 @@ Indeed, micro-meteorology uses its own measurement instruments and techniques.
 
 An example of micro-meteorological instrument is the _three-axial ultrasonic anemometer_, an example of which you can find in the next figure.
 
-![A 3D ultrasonic anemometer example: the USA-1 by Metek GmbH (Courtesy by Servizi Territorio srl)](http://www.meteoflux.it/images/anemometro/image002.png)
+![A 3D ultrasonic anemometer example: the USA-1 by Metek GmbH (Courtesy by [Metek GmbH](http://www.metek.de))](http://www.meteoflux.it/images/anemometro/image002.png)
 
-## The diffusion of micro-meteorological measurement points, 
+The next figure shows an USA-1 3D ultrasonic anemometer on top of the instrument carrying block of a MeteoFlux station.
+
+![An USA-1 ultrasonic anemometer, on top of the instrument-carrying block of a MeteoFlux station (Courtesy of [Servizi Territorio srl](http://www.serviziterritorio.it))](http://www.meteoflux.it/images/stazione_meteoflux/Image00007.jpg)
+
+Other instruments of common use in micro-meteorology are closed- and open-path fast sampling chemical monitors (the chemicals to date being water, carbon dioxide, ammonia, methane and a few others; many will presumably add in the next future, as tunable laser technology spreads).
+
+Also, radiometers in various bands are of wide use, along with specially-designed devices for measuring ground heat flux, surface and ground temperature, and others. Curiously, some of these hi-tech energy budget monitors have found their way into Apollo missions. The already mentioned ALSEP lunar micro-meteorological stations include for example a ground heat flux sensor.
+
+These instruments are assembled together to form special measurement stations especially designed for meteorological applications. An example of this is the MeteoFlux line of stations, like the one shown in the next image.
+
+![Example of a micro-meteorological station (notice the ultrasonic anemometer on top of mast, and the two cup anemometers at lower height for measuring wind gradient above ground (Courtesy by A2A SpA)](http://www.meteoflux.it/images/stazione_meteoflux/Image00009.jpg)
+
+Observing turbulent fluctuations is possible by an ultrasonic anemometer, since its ability to sample wind at rates in excess of 40 Hz, and a resolution of 1 cm/s. The downside is, ultrasonic anemometers produce huge masses of data (36000 samples per hour at 10 Hz sampling rate), which would be a big useless mess if left unprocessed.
+
+In fact, useful information needs to be _distilled_ from the huge data mass. Various techniques exist, and one to date very popular is named _eddy covariance_. This subject is fascinating, but well beyond the scope of `pbl_met`, so we'll not deal with it in depth. Some references are given in this page's bibliography however, so if you are curious about you have somewhere to look. From a more practical standpoint, the consequence is a specially-designed data acquisition and processing device should be used to perform all the complex calculations in real time - like the one shown in the next figure.
+
+![The inside of an early version of a MeteoFlux Core micro-meteorological data acquisition and processing system (courtesy by [Servizi Territorio srl](http://www.serviziterritorio.it))](http://www.meteoflux.it/images/stazione_meteoflux/Image00002.jpg)
 
 
-# Glossary of common micro-meteorological terms
+## The diffusion of micro-meteorological measurement points, and a rationale (hopefully temporary) for `pbl_met`
 
-# Interesting books and resources
+To date micro-meteorological stations are not extremely diffused, yet meanwhile cannot be considered a complete rarity. In Germany and Northern Italy for example is quite common industrial plants host a micro-meteorological station, often including a SODAR/RASS, for monitoring dispersion of pollutant or toxic fugitive emissions. Some Land (in Germany) and Regions (in Italy) even possess and run dedicated micro-meteorological _networks_ (an examples is the SHAKEUP network in Lombardy).
+
+The numbers, in any case, are not immense. For example, in Lombardy there are something like 600 known publicly-owned meteorological stations, but only a dozen micro-meteorological stations comprising a 3D ultrasonic anemometer.
+
+In many places a need for micro-meteorological data exists, but no station is available in the immediate nearby.
+
+What to do, then?
+
+Basically two ways are available: either using data from the closest (really, less farther) station and hope for the best.
+
+Or, estimating micro-meteorological quantities starting from conventional meteorological data collected at a "normal" station in the site neighborhood.
+
+Leaving the first way out, waiting for when a micro-meteorological station will pop up close enough to be useful (something likely to happen sooner or later, given the lowering costs of micro-meteorological instruments), we'll deal with estimation of micro-meteorological data.
+
+This task is commonly performed through a computer program named _meteorological processor_. To date many meteorological processor exists and are in wide use. Some are readily available from the Internet, distributed under some more or less explicit open source license.
+
+The advantage of pre-canned meteorological processor is, they have been already written. All you have to do is filling it its input forms, push a mouse button and wait. That's the way most meteorological data processing is made, for example, by dispersion model users.
+
+This is quite unfortunate however, as meteorological processors also have a _big_ defect, hidden to non-micrometeorologists: they are site and model dependent.
+
+It may well happen that a meteorological processor designed in, say, the U.S. (most of the pre-canned are) used in Europe or elsewhere turns in something just a bit more than a pseudorandom number generator. To name just a couple of European specifics (and leaving to people in other continents to fill with their cases), even the southernmost countries of Europe are located in the far North, from 36° latitude on. Most European population resides in the narrow strip between 45° and 53° of northern latitude (Mercator-type maps are wildly misleading when judging widths and distances in the far North). The same strip in America contains only three significantly large towns: Calgary and Vancouver in Canada, and Seattle in the U.S. Higher latitude means consistently less radiation. Meanwhile, the European climate is remarkably mild thanks to wide internal seas and the Gulf Current. That is to say, the climatological context is entirely different, meanwhile "nordic" and "mediterranean". To make things worse, in few kilometers you change from plains to lakes to very rough mountains. An interesting record exists in the Italian region Calabria, where in 20 km you go from mediterranean sub-tropical climate to arctic-alpine tundra, passing all intermediate degrees, each a few hundred meters wide. To say all this mess in few words: extremely steep gradients. Compare to the large plain areas where most of U.S. population resides.
+
+A much better line of action would be, building _site specific meteorological processors_.
+
+But this, regrettably, is a burdensome difficult and delicate task, not in the range of normal engineers, and demanding the intervention of micro-meteorology specialists. Quite rare beasts, to date.
+
+Here comes the `pbl_met`.
+
+Indeed, providing some routines which are as easy to understand as possible, and embed most calculations necessary to build meteorological processors, is not enough to solve the problem. But, it helps.
+
+And this is the reason behind `pbl_met`: alleviating the pain of building efficient, working site-specific meteorological processors. Still a need exist for micro-meteorology specialists, but their work may at least be less messy. All users of micro-meteorology can reasonably be expected to benefit from this.
+
+
+# A path to micro-meteorology: interesting books and resources
+
+Becoming an expert in micro-meteorology is not a simple task. You can of course, if you are sufficiently determinate, but the journey will be long and demanding.
+
+The main reason of this difficulty is, micro-meteorology is a fast-evolving discipline, dealing with a topic (small scale airflow) of chaotic nature lying close to the boundary of computationally-tractable physics, whose connections with major aspects of life and Earth functions are deep and ever-present.
+
+Also, great responsibility is needed. Dealing with micro-meteorology and its technical applications is akin to tinkering with Nature on the fringe of the Great Unknown Yonder: you would do it with great care.
+
+A poetically-inclined person might observe the endeavour requires much love, for Nature and its processes.
+
+I add, in our culture like many other jobs related to environment this is considered (forgive me for the crudeness) "typical women work", in the most derogatory sense possible: unprofitable (if not unpaid), not giving you any reward in social status, nor able to make you rich in seven days.
+
+Yet, it's a _fascinating_ subject, to say the less. It demands courage, infinite care for details, and a spirit craving to find connections. The potential to get results is almost infinite, unlike in other more mature fields of the Natural Sciences (Physics among them). And the impact of what you do or find may be, literally, deep and decisive. You'll likely find yourself in the good company of many "Artemis-like" people (in the sense of MD Jean Shinoda Bolen), both male and female, deeply in love -and chasing- with Nature.
+
+Maybe, in your country you can find some university course initiating you to micro-meteorology. That's the methodical-but-easy path (more so, if you stay aware what you will learn is only the _starting_ point).
+
+But if you really crave to learn, and cannot expect, you may try on yourself.
+
+## Some attitudinal and cognitive pre-requisites
+
+First and foremost, you should not feel a sense of fear when looking at a partial derivative. A working knowledge of the higher math "for physicists" is a must. Some knowledge of higher-higher maths, of the more abstract kind practiced by mathematicians, may be useful and inspiring, although not indispensable.
+
+You have to be a physicist, too. A physicist is, first and foremost, a special case of naturalist. Not afraid, as I said, by mathematics, but in the first point possessing an intuitive grasp for how natural things go - on the small scale. To the "physicist" I mean, distinguishing between a mathematical proof and an experimental verification, both expressed in formulae, is second nature. Physical "laws" withstanding experimental verification are not just mathematical proofs. The latter may be brilliant and definitive, but no mathematical entity in itself will predict anything physical, if left unconnected from reality.
+
+You should know, and enjoy, computer programming. Considering this task a chore, whose end result only matters, will be the fastest way to block your progress. Surely, you will unlikely build a meteorological processor. Writing working, sound computer programs demands a lot of application, and attention to small details. Since making mistakes is inevitable, you should be not afraid of them; besides, if your ego feels at unease with the very idea you can make errors, you will handicap yourself.
 
