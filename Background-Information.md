@@ -127,35 +127,7 @@ And this is the reason behind `pbl_met`: alleviating the pain of building effici
 
 # A path to micro-meteorology: interesting books and resources
 
-Becoming an expert in micro-meteorology is not a simple task. You can of course, if you are sufficiently determinate, but the journey will be long and demanding.
-
-The main reason of this difficulty is, micro-meteorology is a fast-evolving discipline, dealing with a topic (small scale airflow) of chaotic nature lying close to the boundary of computationally-tractable physics, whose connections with major aspects of life and Earth functions are deep and ever-present.
-
-Also, great responsibility is needed. Dealing with micro-meteorology and its technical applications is akin to tinkering with Nature on the fringe of the Great Unknown Yonder: you would do it with great care.
-
-A poetically-inclined person might observe the endeavour requires much love, for Nature and its processes.
-
-I add, in our culture like many other jobs related to environment this is considered (forgive me for the crudeness) "typical women work", in the most derogatory sense possible: unprofitable (if not unpaid), not giving you any reward in social status, nor able to make you rich in seven days.
-
-Yet, it's a _fascinating_ subject, to say the less. It demands courage, infinite care for details, and a spirit craving to find connections. The potential to get results is almost infinite, unlike in other more mature fields of the Natural Sciences (Physics among them). And the impact of what you do or find may be, literally, deep and decisive. You'll likely find yourself in the good company of many "Artemis-like" people (in the sense of MD Jean Shinoda Bolen), both male and female, deeply in love -and chasing- with Nature.
-
-Maybe, in your country you can find some university course initiating you to micro-meteorology. That's the methodical-but-easy path (more so, if you stay aware what you will learn is only the _starting_ point).
-
-But if you really crave to learn, and cannot expect, you may try on yourself. More about later.
-
-## Some attitudinal and cognitive pre-requisites
-
-First and foremost, you should not feel a sense of fear when looking at a partial derivative. A working knowledge of the higher math "for physicists" is a must. Some knowledge of higher-higher maths, of the more abstract kind practiced by mathematicians, may be useful and inspiring, although not indispensable.
-
-You have to be a physicist, too. A physicist is, first and foremost, a special case of naturalist. Not afraid, as I said, by mathematics, but in the first point possessing an intuitive grasp for how natural things go - on the small scale. To the "physicist" I mean, distinguishing between a mathematical proof and an experimental verification, both expressed in formulae, is second nature. Physical "laws" withstanding experimental verification are not just mathematical proofs. The latter may be brilliant and definitive, but no mathematical entity in itself will predict anything physical, if left unconnected from reality.
-
-You should know, and enjoy, computer programming. Considering this task a chore, whose end result only matters, will be the fastest way to block your progress. Surely, you will unlikely build a meteorological processor. Writing working, sound computer programs demands a lot of application, and attention to small details. Since making mistakes is inevitable, you should be not afraid of them; besides, if your ego feels at unease with the very idea you can make errors, you will handicap yourself. A large part of why computer programming is fun is just chasing, locating and fixing bugs.
-
-Last, to use `pbl_met` you need to know Fortran 95 and 2003.
-
-## Some references, for self-learners
-
-If you crave to start, to the point to learn yourself, you may start from some books. Many excellent textbooks deal with micro-meteorology and micro-climatology, and a patient scan of the Internet might provide you with some self-glimpse.
+Many excellent textbooks deal with micro-meteorology and micro-climatology, and a patient scan of the Internet might provide you with some self-glimpse.
 
 Without any claim of being exhaustive (something, I feel, impossible even with an ideal preparation) I will sharing some of the titles I've found useful.
 
