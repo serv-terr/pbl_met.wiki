@@ -28,11 +28,51 @@ In fact, the ground surface heat warms by direct contact the air immediately abo
 
 On night-time a simila process occurs, but in reverse. Without solar inbound radiation the ground surface radiates in thermal infrared band towards the atmosphere, while cooling - and making the air in contact with it contract and get heavier. Fortunately for us, the atmosphere is not entirely transparent to infrared radiation and a large part of it is reflected back to ground, contrasting its cooling.
 
-These PBL effect are so important they appear in the global energy budget of the Earth atmosphere. You may see it in the following figure, taken from the IPCC Report 2015[IPCC Report 2015](http://www.ipcc.ch).
+These PBL effect are so important they appear in the global energy budget of the Earth atmosphere. You may see it in the following figure, taken from the [IPCC Report 2014](http://www.ipcc.ch).
 
 ![Global energy balance of Earth atmosphere, from IPCC report](https://www.ipcc.ch/publications_and_data/ar4/wg1/en/fig/faq-1-1-figure-1.jpeg)
 
-The two terms in this figure we are dealing with are "Thermals", the phenomenon just presented, and 
+The two terms in this figure we are dealing with are "Thermals", the phenomenon just presented, and "Evapotranspiration", its sister-phenomenon in which the Sun radiation energy doe not cause a change of  air and ground temperature, but change of state (evaporation/condensation) of water.
+
+If you compare the numbers quantifying energy flows in the global budget you may notice the ones associated to thermals and evapotranspiration are pretty small compared to others - especially the infrared (long wave) radiation's. The impression you get is, however, quite misleading. Also important to notice is the _time scale_, not portrayed in the figure. That of thermals and evapotranspiration ranges from 0.01 second to 1 hour, while all other flows change over years to million years. It actually is thermals plus evapotranspiration to cause the fast-pace changes, and the overall regulatory effect, our living being physiologies are attuned to.
+
+The effect of micro-meteorologically induced changes may be so strong in fact to mask, in some cases, the effect of global warming. For example, a brainless urban expansion, with the associated decrease of permeable ground, cuts evapotranspiration; the only other phanomenon occurring at same time scale, thermals, will then take care, its way, of the excess energy. As a result, urban heat island phenomena expand: all heat formerly causing water evaporation goes in warming air directly, with mean temperature change far in excess of global heating - and with crazy consequences, including an increase of energy consumption to power a mass of air conditioners, themselves contributing to air warming in an additional way. 
+
+# Technical applications of micro-meteorology
+
+In the preceding section we've seen some phenomena whose span is the entire Earth surface. They are of paramount importance, of course, but their global extent may give the impression they're quite afar from us (they are _not_, of course).
+
+More egoistically, from a species standpoint, we have to admit all of us (with the -temporary- exception of astronauts, plane pilots and airline passengers) spend all our life in the PBL. There we plow and sow our fields, breed our cattle, produce our goods, and release our pollutants.
+
+All these anthropogenic processes have some relation or other with micro-meteorological phenomena, but in some cases these otherwise subtle links are more visible.
+
+The following is a (wildly incomplete) list of human activities affected to a measurable extent by micro-meteorological processes, and helps micro-meteorology can give.
+
+* _Air pollution_. Once released into the atmosphere, pollutants drift into the PBL and dilute thanks to turbulence. Knowledge of micro-meteorology in this case helps predicting where lousy and toxic human-borne gaseous and particulate wastes will go, at which concentration, and to what risk for human/environmental health and wealth. Micro-meteorology in some lucky instances may even help controlling pollution, for example suggesting when to emit pollutants and when to refrain.
+* _Wind energy_. The production of wind turbines is often regarded as purely determined by mean wind, a global-scale meteorological phenomenon besides micro-meteorology: whether to install a wind turbine or farm, and telling the bank how many years will they get to repay is done using simplified models and classical meteorological measurements. This manager's perspective has little to do with what will it happen when the turbine will be finally put in operation: then _maintenance cost_ will make the difference. And, maintenance cost is eminently micro-meteorology driven: for example, turbine should not operate under excessive wind shear or excessive vertical wind component - would operation occur in these cases, the turbine manufacturer can refuse to pay in case of damage during guarantee period, changing a possible future profit in a certain financial catastrophe. In countries where wind energy is more developed (Germany, to mention one) micro-meteorology, or better micro-climatology, enters economical evaluations since the beginning, as a risk-reduction measure.
+* _Structural engineering_. Any human-built structure has its own specific vibration modes and characteristic frequencies, some of which fall well in range of micro-meteorological airflow spectra. If the structure's characteristic frequency and local micro-climatological spectral distribution do not match (i.e. overlap), resonances may occur. As a consequence the structure may wear out prematurely, or even fail. Micro-meteorology may help, by providing statistical characterization and charts of turbulence spectra.
+* _Agricolture and forestry_. Growing crops and forests extract from the atmosphere enormous amounts of carbon dioxide, and release immense amounts of water vapor and oxygen. These fluxes, occurring in the vertical direction, are essentially induced by turbulent mixing. Micro-meteorology then helps directly, by measuring these fluxes in real time and allowing farmers to deduce, among other things, crop health state, vulnerability to fire, productivity. Based on this information, they can decide for example how to irrigate with maximum effect at minimum cost.
+* _Civil protection and defence_. The diffusion of, for example, radioactive particulates from a "dirty nuclear bomb" by a terrorist can be predicted and quantified if knowledge of micro-climatology is detailed enough. The same applies to, just to name a few, to unintentional toxic releases (industrial accidents), wildfires, and more. Prospective studies have been conduced (e.g. in Berlin underground railway, by the University of Bochum) to find air- and consequently toxic-flow patterns in confined spaces, like complex underground stations and intersections, relating them (an eminently micro-meteorological phenomenon) to simple tracers of classical meteorological origin, like for example air pressure and wind speed at underground entrances. Studies like these are invaluable as a way to decide how and where to intervene before the undesired event occurs.
+* _Warfare_. Excluding the (fortunately banned) use of chemical aggressives, micro-meteorology has many military uses. For example, shell impact point dispersion of light artillery is a function of (among other things) atmospheric turbulence. Missile guidance system must be able to compensate for the very fast changes in wind speed, air density and other turbulence-affected factors within the PBL; this is of special concern for ground-ground and air-ground warheads aimed at soft and armored targets. Curiously, one of the first applications of micro-meteorology, possibly the one marking the birth of the discipline in the U.S., was military: during the First and Second World War it was observed that chemical aggressives tended to be more effective in certains part of the day. In others, either the aggressives tended to disperse too quickly to develop a lethal or impairing concentration, or pooled in the terrain lows with scattered "effectiveness", if we want to say this. Eventually, these empirical observation led Pasquill and Gifford to introduce their stability categories, possibly the first technical result of micro-meteorology.
+
+These technical applications are not for the far future: they're already in wide use in many countries, and give their owners already a competitive (economical and military) advantage, of strategic level.
+
+Knowledge of micro-meteorology is also important to understand how Earth and the life overall function. Not the only element of course, but an important and often overlooked one.
+
+This is why, in our opinion, the general public should spend time, and tax resources, entering and staying in touch with micro-meteorology.
+
+## Measurement techniques
+
+Dealing with turbulence, an intrinsically very quick phenomenon, micro-meteorology taken minimal or no advantage at all from conventional instruments used to measure airflow. Mechanical anemometers, for example, with their finite moment of inertia tend to smooth fluctuations out. This implicit low-pass filtering is great if all you want to measure is mean wind, as in classical meteorology or air traffic safety. This is way the conventional anemometer is to date very seldom used.
+
+Indeed, micro-meteorology uses its own measurement instruments and techniques.
+
+An example of micro-meteorological instrument is the _three-axial ultrasonic anemometer_, an example of which you can find in the next figure.
+
+![A 3D ultrasonic anemometer example: the USA-1 by Metek GmbH (Courtesy by Servizi Territorio srl)](http://www.meteoflux.it/images/anemometro/image002.png)
+
+## The diffusion of micro-meteorological measurement points, 
+
 
 # Glossary of common micro-meteorological terms
 
