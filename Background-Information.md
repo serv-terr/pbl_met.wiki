@@ -141,7 +141,7 @@ Yet, it's a _fascinating_ subject, to say the less. It demands courage, infinite
 
 Maybe, in your country you can find some university course initiating you to micro-meteorology. That's the methodical-but-easy path (more so, if you stay aware what you will learn is only the _starting_ point).
 
-But if you really crave to learn, and cannot expect, you may try on yourself.
+But if you really crave to learn, and cannot expect, you may try on yourself. More about later.
 
 ## Some attitudinal and cognitive pre-requisites
 
@@ -149,5 +149,23 @@ First and foremost, you should not feel a sense of fear when looking at a partia
 
 You have to be a physicist, too. A physicist is, first and foremost, a special case of naturalist. Not afraid, as I said, by mathematics, but in the first point possessing an intuitive grasp for how natural things go - on the small scale. To the "physicist" I mean, distinguishing between a mathematical proof and an experimental verification, both expressed in formulae, is second nature. Physical "laws" withstanding experimental verification are not just mathematical proofs. The latter may be brilliant and definitive, but no mathematical entity in itself will predict anything physical, if left unconnected from reality.
 
-You should know, and enjoy, computer programming. Considering this task a chore, whose end result only matters, will be the fastest way to block your progress. Surely, you will unlikely build a meteorological processor. Writing working, sound computer programs demands a lot of application, and attention to small details. Since making mistakes is inevitable, you should be not afraid of them; besides, if your ego feels at unease with the very idea you can make errors, you will handicap yourself.
+You should know, and enjoy, computer programming. Considering this task a chore, whose end result only matters, will be the fastest way to block your progress. Surely, you will unlikely build a meteorological processor. Writing working, sound computer programs demands a lot of application, and attention to small details. Since making mistakes is inevitable, you should be not afraid of them; besides, if your ego feels at unease with the very idea you can make errors, you will handicap yourself. A large part of why computer programming is fun is just chasing, locating and fixing bugs.
 
+Last, to use `pbl_met` you need to know Fortran 95 and 2003.
+
+## Some references, for self-learners
+
+If you crave to start, to the point to learn yourself, you may start from some books. Many excellent textbooks deal with micro-meteorology and micro-climatology, and a patient scan of the Internet might provide you with some self-glimpse.
+
+Without any claim of being exhaustive (something, I feel, impossible even with an ideal preparation) I will sharing some of the titles I've found useful.
+
+* A basic (although not divulgative) _entrée_ to the subject is S.P. Arya, "Introduction to Micrometeorology", 2nd Edition, Elsevier, 2001. Quite comprehensive and, in my opinion, plainly written, easy to understand. It does not delves into the mathematical details - but that's perfect for an introduction.
+* A classic presentation of micro-meteorology, with the quantitative part expanded, good to put hands on main concept, is R.B. Stull, "An Introduction to Boundary Layer Meteorology", Kluwer Academic Publishers, 1988. The term "Introduction" in book title is a bit of a misnomer: I've found this book more advanced than Arya's. Sure you will not escape some useful formulae.
+* This text is more practically-oriented: T. Foken, "Micrometeorology", Springer, 2008. Here many useful data and formulae are presented, in a terse style. I've found it useful after having read the two preceding books.
+* Textbooks about micro-meteorology in the strict sense often focus on processes, dynamics and their description, possibly of numerical type. The thing they do not content at a large extend is, data and information on the more "climatological" aspects of micro-meteorology. This is a classic gap-filler: R. Oke, "Boundary Layer Climates", Routledge, 1987.
+* On the same line of Oke's, the following textbook delves at some depth into the subject of fluxes in environment: J.L. Monteith, "Principles of Environmental Physics", Academic Press, 2007
+* Another interesting book, is: R. Geiger, R.H. Aron, P. Todhunter, "The Climate Near the Ground", 5th edition, Vieweg, 1995. Valuable to European readers especially, as it makes available many European data.
+* Micro-meteorology is _not_ meteorology, and understanding something about the deep differences between these disciplines is maybe better if you get something specifically meteorology, as in: J.R. Holton, "Introduction to Dynamical Meteorology", 5th edition, Academic Press, 2012.
+
+This should be enough as a starter. Once you master these books' contents, you can begin reading papers on peer-reviewed journals like Boundary Layer Meteorology, and similar.
+* 
