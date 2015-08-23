@@ -140,4 +140,3 @@ Without any claim of being exhaustive (something, I feel, impossible even with a
 * Micro-meteorology is _not_ meteorology, and understanding something about the deep differences between these disciplines is maybe better if you get something specifically meteorology, as in: J.R. Holton, "Introduction to Dynamical Meteorology", 5th edition, Academic Press, 2012.
 
 This should be enough as a starter. Once you master these books' contents, you can begin reading papers on peer-reviewed journals like Boundary Layer Meteorology, and similar.
-* 
