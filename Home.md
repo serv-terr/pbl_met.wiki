@@ -2,17 +2,23 @@
 
 ## What is it?
 
-_pbl_met_ is a library composed by various Fortran modules, test programs and accompanying data. The purpose of _pbl_met_ is to alleviate the chore of writing meteorological processors, by providing routines computing or estimating the quantities commonly required by atmospheric dispersion models and other computing codes.
+_pbl_met_ is a library composed by various Fortran modules, test programs and accompanying data. The purpose of _pbl_met_ is to alleviate the chore of writing meteorological processors and data processing systems, by providing routines computing or estimating the quantities commonly required by atmospheric dispersion models and other computing codes.
 
-## Organization
+## Why open source?
+
+By its very nature, the _pbl_met_ plays a foundational role in open source and commercial applications (for example the SODAR-aware meteorological processor and atmospheric dispersion input preparation code _ST-Me_ by Servizi Territorio srl).
+
+Because of this foundational role, it is important its structure and implementation details are accessible to everyone for inspection and, eventually, correction. This can happen if the _pbl_met_ code is open source, and people actually access and peruse it.
+
+## Library organization
 
 _pbl_met_ is delivered as a set of Fortran modules, each dedicated to a specific theme in met processing (e.g. psychrometry, radiation, PBL, ...).
 
-Individual modules are independent on each others, and may then be downloaded per-need.
+Individual modules are interdependent, and then it is advisable to always download the whole library.
 
 In this Wiki individual modules are also shortly described: check index to discover all about them. Also please consider _pbl_met_ has been intentionally designed for source readability: sources themselves are the eventual documentation. _pbl_met_ is open source, so please consider exploiting this nice opportunity.
 
-## Fortran version and reference compiler
+## Fortran version and reference compilers
 
 Modules are written in Fortran 2003 with a minor use of 2008 extensions. Most _pbl_met_ modules however comply with the simpler Fortran 95.
 
@@ -40,7 +46,7 @@ We, the authors, include _pbl_met_ modules directly in our projects, whenever we
 
 Unlike in the old PBL_MET, we have intentionally and positively decided to _not_ package _pbl_met_ as anobject library.
 
-We feel using sources directly, rather than linking to apre-canned object library, encourages curiosity: meteorological processing is quite an art more than science, and a critical mind set is essential to produce intellectually honest and professionally sound results. In addition, this is an easy catch given _pbl_met_ structural simplicity - really, building a library seemed us overkill.
+We feel using sources directly, rather than linking to a pre-canned object library, encourages curiosity: meteorological processing is quite an art more than science, and a critical mind set is essential to produce intellectually honest and professionally sound results. This is an easy catch given _pbl_met_ structural simplicity - really, building a library seemed us overkill.
 
 Of course you are free to package together _pbl_met_ modules as an object library if you like. We too have made from time to time. Using sources directly instead of compiled object code is quite the norm in communities like Ada language users, as a way to encourage code understanding - something of great value in safety-critical applications. The same is maybe not yet so common among Fortran programmers, but we would like you too give this way a try.
 
@@ -82,5 +88,13 @@ In this Wiki you will find a short description of the modules (one chapter per m
 
 These are the modules of pbl_met now avalable.
 
-* `Psychrometry.f90` - Some useful psychrometric formulae (e.g. to get dew point, wet bulb temperature, saturation and current water vapor partial pressure, ...).
-* 'Radiometry.f90'
+* `Psychrometry.f90` - Some useful psychrometric formulae (e.g. to get dew point, wet bulb temperature, saturation and current water vapor partial pressure, ...), and related stuff.
+* `Radiometry.f90` - Routines devoted to air-surface energy budget.
+
+In addition to _pbl_met_ modules, some auxiliary modules are also available:
+
+* `NaN_Support.f90` - Access to a non-signalling NaN value, used to indicate unavailable or invalid data.
+* `Time_Management.f90` - Useful calendar functions.
+
+# Psychrometry module
+## 
