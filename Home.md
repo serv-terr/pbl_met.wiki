@@ -22,7 +22,7 @@ Also notice the authors and maintainers of _pbl_met_ will make no specific effor
 
 ## Support of compilers other than `gfortran`
 
-We simply do not care explicitly.
+In addition to the GNU Fortran, we support use of the Intel Fortran Compiler. The community edition of it has been used in Linux for this open-source project.
 
 Some of the authors have successfully built _pbl_met_ with compilers from other developers/vendors. Our current impression is _pbl_met_ is quite compiler independent, but our tight time frame did not allow for a systematic test. By the way, this is an interesting volunteering area.
 
@@ -83,3 +83,4 @@ In this Wiki you will find a short description of the modules (one chapter per m
 These are the modules of pbl_met now avalable.
 
 * `Psychrometry.f90` - Some useful psychrometric formulae (e.g. to get dew point, wet bulb temperature, saturation and current water vapor partial pressure, ...).
+* 'Radiometry.f90'
