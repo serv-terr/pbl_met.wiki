@@ -97,4 +97,17 @@ In addition to _pbl_met_ modules, some auxiliary modules are also available:
 * `Time_Management.f90` - Useful calendar functions.
 
 # Psychrometry module
-## 
+## `WaterSaturationPressure`: Saturation vapor pressure at a given temperature
+## `E_SAT_1`: Saturation water vapor pressure, from old PBL_MET
+## `D_E_SAT`: Derivative of saturation water vapor pressure, from old PBL_MET
+## `PrecipitableWater`: Estimate the amount of precipitable water
+## `WaterVaporPressure`: Water vapor partial pressure
+## `RelativeHumidity`: Relative humidity
+## `AbsoluteHumidity`: Absolute humidity (i.e. density of water vapor in air)
+## `AirDensity`: Density of air, given temperature and pressure
+## `RhoCp`: Product of air density and constant pressure thermal capacity of air
+## `DewPointTemperature`: Approximate dew point temperature
+## `WetBulbTemperature`: Wet bulb temperature estimate, given dry bulb temperature, relative humidity and pressure
+## `SonicTemperature`: Estimate ultrasonic temperature given dry bulb temperature, relative humidity and pressure
+
+# Radiometry module
