@@ -98,6 +98,11 @@ In addition to _pbl_met_ modules, some auxiliary modules are also available:
 
 # Psychrometry module
 ## `WaterSaturationPressure`: Saturation vapor pressure at a given temperature
+
+Function prototype:
+
+rEsat = WaterSaturationPressure
+
 ## `E_SAT_1`: Saturation water vapor pressure, from old PBL_MET
 ## `D_E_SAT`: Derivative of saturation water vapor pressure, from old PBL_MET
 ## `PrecipitableWater`: Estimate the amount of precipitable water
