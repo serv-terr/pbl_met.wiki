@@ -1,12 +1,18 @@
 # Overall module contents
 
-Module "Psychrometry" is the pbl_met repository for procedures quantifying relationships among temperature, water vapor contents, and other related quantities.
+Module "Psychrometry" is the _pbl_met_ repository for procedures quantifying relationships among temperature, water vapor contents, and other related quantities. It might have as well be named "thermodynamics", as its scope is a bit broader than psychrometry in the strict sense.
 
 Psychrometry module contains the following procedures:
 
 * `WaterSaturationPressure`: Function - Saturation vapor pressure at a given temperature
+* `E_SAT_1`: Function - Saturation vapor pressure at a given temperature, from the old PBL_MET
+* `D_E_SAT`: Function - First derivative of the saturation vapor pressure at a given temperature, from the old PBL_MET
+* `PrecipitableWater`: Function - Water column equivalent to the precipitable amount
 * `WaterVaporPressure`: Function - Water vapor partial pressure
 * `RelativeHumidity`: Function - Relative humidity
+* `AbsoluteHumidity`: Function - Absolute humidity (i.e. density of water vapour)
+* `AirDensity`: Function - Density of air
+* `RhoCp`: Function - Product of density of air with constant-pressure air thermal capacity
 * `DewPointTemperature`: Function - Approximate dew point temperature
 * `WetBulbTemperature`: Function - Wet bulb temperature estimate, given dry bulb temperature, relative humidity and pressure
 * `SonicTemperature`: Function - Estimate ultrasonic temperature given dry bulb temperature, relative humidity and pressure
@@ -34,6 +40,63 @@ Result:
 Notes:
 
 1. Value given by this routine is an "absolute" pressure, and then should be used only close to sea level. At altitudes much above sea level this value should be reduced accordingly to pressure lapse with altitude.
+
+
+## Function `E_SAT_1`
+
+Estimates the water vapor saturation pressure in air from current temperature.
+
+Call convention:
+
+    Es = E_SAT_1(Ta)
+
+Input parameters:
+
+* Ta: Air temperature (K)
+
+Result:
+
+* Es: Saturation vapor pressure (hPa)
+
+Notes:
+
+1. Value given by this routine is an "absolute" pressure, and then should be used only close to sea level. At altitudes much above sea level this value should be reduced accordingly to pressure lapse with altitude.
+2. This routine differs from `WaterSaturationPressure`, as it does not discriminate between solid and liquid
+phases, and uses a less accurate approximation. Function `E_SAT_1` has been retained for historical reasons, and because it is still used in legacy code. Its use for new developments is not recommended however, and `WaterSaturationPressure` should be preferred.
+
+## Function `D_E_SAT`
+
+Estimates the derivative of water vapor saturation pressure in air from current temperature.
+
+Call convention:
+
+    dEs = D_E_SAT(Ta)
+
+Input parameters:
+
+* Ta: Air temperature (K)
+
+Result:
+
+* dEs: Derivative with respect to temperature of the saturation vapor pressure (hPa)
+
+
+## Function `PrecipitableWater`
+
+Estimates the amount of precipitable water present in the atmosphere.
+
+Call convention:
+
+    mm = PrecipitableWater(Ea, Pa)
+
+Input parameters:
+
+* Ea: Partial pressure of water vapour (hPa)
+* Pa: Air pressure (hPa)
+
+Result:
+
+* mm: Height of the water column generated would all the precipitable water did actually precipitate (mm)
 
 
 ## Function `WaterVaporPressure`
@@ -76,6 +139,60 @@ Input parameters:
 Result:
 
 * RelH: Relative humidity (%)
+
+
+## Function `AbsoluteHumidity`
+
+Estimate absolute humidity (water vapour density) given dry bulb temperature and partial pressure of water vapour.
+
+Call convention:
+
+    AbsH = AbsoluteHumidity(Td, Ea)
+
+Input parameters:
+
+* Td: Dry bulb temperature (K)
+* Ea: Partial pressure of water vapour (hPa)
+
+Result:
+
+* AbsH: Absolute humidity (kg/m3)
+
+
+## Function `AirDensity`
+
+Estimate density of air given dry bulb temperature and air pressure.
+
+Call convention:
+
+    Rho = AirDensity(Td, Pa)
+
+Input parameters:
+
+* Td: Dry bulb temperature (K)
+* Pa: Air pressure (hPa)
+
+Result:
+
+* Rho: Density of air (kg/m3)
+
+
+## Function `RhoCp`
+
+Estimate the product of air density and constant-pressure thermal capacity of air given dry bulb temperature and air pressure.
+
+Call convention:
+
+    rC = RhoCp(Td, Pa)
+
+Input parameters:
+
+* Td: Dry bulb temperature (K)
+* Pa: Air pressure (hPa) (optional; simplified relation used if missing)
+
+Result:
+
+* rC: Product of air density and constant pressure thermal capacity
 
 
 ## Function `DewPointTemperature`
