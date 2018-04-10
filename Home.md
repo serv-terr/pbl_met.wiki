@@ -101,7 +101,16 @@ In addition to _pbl_met_ modules, some auxiliary modules are also available:
 
 Function prototype:
 
-rEsat = WaterSaturationPressure
+    es = WaterSaturationPressure(Ta)
+
+Input parameters:
+- Ta  Air temperature (K)
+
+Output parameters:
+--None--
+
+Result:
+- Water saturation pressure (hPa)
 
 ## `E_SAT_1`: Saturation water vapor pressure, from old PBL_MET
 ## `D_E_SAT`: Derivative of saturation water vapor pressure, from old PBL_MET
