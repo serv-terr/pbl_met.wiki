@@ -1,4 +1,4 @@
-![pbl_met logo](http://github.com/serv-terr/pbl_met/pbl_met_Logo.png)
+![pbl_met logo](https://github.com/serv-terr/pbl_met/pbl_met_Logo.png)
 
 # Welcome to the _pbl_met_ wiki!
 
